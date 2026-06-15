@@ -1,0 +1,8 @@
+{
+  "name": "Remix: QuranVideo AI",
+  "description": "Create professional Quran recitation videos automatically using AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
